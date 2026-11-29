@@ -2,7 +2,7 @@ const projects = [
   {
     "name": "Отличник",
     "category": "Образование",
-    "icon": "assets/projects/quiz-excellence/icon.png",
+    "icon": "assets/projects/quiz-excellence/books-icon.png",
     "description": "Учёба и тесты для 1–11 классов. Школьная программа в игровом формате.",
     "achievement": "10,6 тыс. активных устройств за месяц · срез от 29.11.2026",
     "googlePlay": "com.Pinchukov.Quetz"
